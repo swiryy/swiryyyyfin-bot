@@ -1,0 +1,9 @@
+services:
+  swiryyyyfin-bot:
+    build: .
+    container_name: swiryyyyfin-bot
+    restart: unless-stopped
+    env_file:
+      - .env
+    volumes:
+      - ./data:/app/data

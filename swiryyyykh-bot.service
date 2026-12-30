@@ -1,0 +1,15 @@
+[Unit]
+Description=Swiryyyyfin Personal Finance Telegram Bot (S24 Ultra Tracker)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/swiryyyykh-bot
+ExecStart=/opt/swiryyyykh-bot/.venv/bin/python /opt/swiryyyykh-bot/main.py
+Restart=always
+RestartSec=5
+Environment=PYTHONUNBUFFERED=1
+
+[Install]
+WantedBy=multi-user.target
